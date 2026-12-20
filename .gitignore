@@ -1,0 +1,12 @@
+__pycache__/
+evidence/
+*.py[cod]
+ebpf/vmlinux.h
+ebpf/vmlinux.h.tmp
+ebpf/bpf_activity.bpf.o
+ebpf/bpf-activity-monitor
+monitor.exe
+monitor-linux-*
+monitor-android-*
+.gomodcache/
+*.tar.gz
