@@ -1,0 +1,5 @@
+# Record BPF syscall activity. The audit key is used by ausearch and downstream
+# log pipelines. These rules collect syscall metadata; they do not collect BPF
+# program contents or process memory.
+-a always,exit -F arch=b64 -S bpf -k bpf_activity
+-a always,exit -F arch=b32 -S bpf -k bpf_activity
