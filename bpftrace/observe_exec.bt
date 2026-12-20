@@ -1,0 +1,8 @@
+#!/usr/bin/env bpftrace
+// Observe executable paths passed to execve. This may include sensitive paths;
+// keep output local and access-controlled.
+tracepoint:syscalls:sys_enter_execve
+{
+    printf("execve uid=%d pid=%d comm=%s path=%s\n",
+        uid, pid, comm, str(args.filename));
+}

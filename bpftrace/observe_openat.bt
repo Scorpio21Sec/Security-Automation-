@@ -1,0 +1,8 @@
+#!/usr/bin/env bpftrace
+// Observe paths requested through openat. This records metadata only; it does
+// not read file contents.
+tracepoint:syscalls:sys_enter_openat
+{
+    printf("openat uid=%d pid=%d comm=%s path=%s\n",
+        uid, pid, comm, str(args.filename));
+}

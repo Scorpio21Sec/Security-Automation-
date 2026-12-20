@@ -1,0 +1,8 @@
+#!/usr/bin/env bpftrace
+// Observe bpf() command IDs and process metadata. Does not read the attr
+// pointer, load programs, or modify kernel/user memory.
+tracepoint:syscalls:sys_enter_bpf
+{
+    printf("BPF syscall uid=%d pid=%d tid=%d comm=%s cmd=%d\n",
+        uid, pid, tid, comm, args.cmd);
+}
