@@ -1,0 +1,1 @@
+{"timestamp_ns_since_boot":123456789000,"pid":200,"uid":1000,"command_id":5,"command":"BPF_PROG_LOAD","comm":"demo-loader"}

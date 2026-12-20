@@ -1,0 +1,20 @@
+[
+  {
+    "id": 101,
+    "type": "tracepoint",
+    "name": "system_observer",
+    "tag": "0011223344556677",
+    "gpl_compatible": true,
+    "bytes_xlated": 528,
+    "map_ids": [7]
+  },
+  {
+    "id": 202,
+    "type": "kprobe",
+    "name": "",
+    "tag": "8899aabbccddeeff",
+    "gpl_compatible": true,
+    "bytes_xlated": 768,
+    "map_ids": []
+  }
+]

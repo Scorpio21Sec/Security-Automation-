@@ -1,0 +1,5 @@
+; Example translated instruction dump for an offline triage demonstration.
+  0: (bf) r6 = r1
+  1: (85) call bpf_probe_write_user#36
+  2: (85) call bpf_override_return#58
+  3: (85) call bpf_send_signal#109
